@@ -1,0 +1,6 @@
+{
+  "name": "DK Edits API",
+  "description": "Embedded REST API server, endpoint studio, API key manager, and live HTTP playground for DK Edits API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

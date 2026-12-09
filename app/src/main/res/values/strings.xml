@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">DK Edits API</string>
+    <string name="brand_subtitle">REST Engine v1.4</string>
+    <string name="nav_gateway">Gateway</string>
+    <string name="nav_endpoints">Endpoints</string>
+    <string name="nav_tester">Playground</string>
+    <string name="nav_console">Keys &amp; Logs</string>
+    <string name="server_online">SERVER ONLINE</string>
+    <string name="server_offline">SERVER STOPPED</string>
+    <string name="action_start_server">Start API</string>
+    <string name="action_stop_server">Stop API</string>
+    <string name="action_send_request">Send Request</string>
+    <string name="action_new_endpoint">New Endpoint</string>
+    <string name="action_new_key">Generate Key</string>
+    <string name="action_clear_logs">Clear Logs</string>
+</resources>
